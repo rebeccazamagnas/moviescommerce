@@ -1,0 +1,23 @@
+services:
+  api:
+    build:
+      context: ./api
+      dockerfile: Dockerfile
+    container_name: movies-api
+    ports:
+      - "3000:3000"
+    env_file: .env
+    volumes:
+      - ./api/data:/app/data
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    container_name: ng-ecommerce-web
+    ports:
+      - "4200:80"
+    depends_on:
+      - api
+    restart: unless-stopped

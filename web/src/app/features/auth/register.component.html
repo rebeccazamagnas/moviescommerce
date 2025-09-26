@@ -1,0 +1,26 @@
+<div class="container py-5" style="max-width:520px;">
+  <h2 class="h4 mb-3">{{ 'auth.register' | translate }}</h2>
+  <form (ngSubmit)="submit()" class="vstack gap-3">
+    <div>
+      <label class="form-label">Nome</label>
+      <input class="form-control" [(ngModel)]="model.username" name="username" required />
+    </div>
+    <div>
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" [(ngModel)]="model.email" name="email" required />
+    </div>
+    <div>
+      <label class="form-label">Senha</label>
+      <input type="password" class="form-control" [(ngModel)]="model.password" name="password" required />
+    </div>
+    <div>
+      <label class="form-label">Papel</label>
+      <select class="form-select" [(ngModel)]="model.role" name="role">
+        <option value="user">Usuário</option>
+        <option value="admin">Admin</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn-primary w-100">{{ 'auth.register' | translate }}</button>
+    <p class="text-danger small" *ngIf="error">{{ error }}</p>
+  </form>
+</div>

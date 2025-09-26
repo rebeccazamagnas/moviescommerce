@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@angular/forms": "^20.3.2",
+    "@angular/router": "^20.3.2",
+    "@ngx-translate/core": "^16.0.4",
+    "@ngx-translate/http-loader": "^16.0.1"
+  }
+}

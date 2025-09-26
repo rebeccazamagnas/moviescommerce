@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "catalog": "Catalog",
+    "admin": "Admin"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Sign up"
+  },
+  "catalog": {
+    "title": "Catalog",
+    "add": "Add to cart",
+    "edit": "Edit",
+    "remove": "Remove"
+  },
+  "form": {
+    "title": "Title",
+    "price": "Price",
+    "desc": "Description",
+    "stock": "Stock",
+    "image": "Image"
+  }
+}

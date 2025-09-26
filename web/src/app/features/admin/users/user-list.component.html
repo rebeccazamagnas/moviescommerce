@@ -1,0 +1,15 @@
+<div class="container py-4">
+  <h2 class="h4 mb-3">Usuários</h2>
+  <div class="table-responsive">
+    <table class="table table-sm table-striped align-middle">
+      <thead><tr><th>Nome</th><th>Email</th><th>Papel</th></tr></thead>
+      <tbody>
+        <tr *ngFor="let u of users">
+          <td>{{ u.username }}</td>
+          <td>{{ u.email }}</td>
+          <td>{{ u.role || 'user' }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

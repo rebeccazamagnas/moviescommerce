@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "catalog": "Catálogo",
+    "admin": "Admin"
+  },
+  "auth": {
+    "login": "Entrar",
+    "logout": "Sair",
+    "register": "Cadastrar"
+  },
+  "catalog": {
+    "title": "Catálogo",
+    "add": "Adicionar ao carrinho",
+    "edit": "Editar",
+    "remove": "Remover"
+  },
+  "form": {
+    "title": "Título",
+    "price": "Preço",
+    "desc": "Descrição",
+    "stock": "Estoque",
+    "image": "Imagem"
+  }
+}
